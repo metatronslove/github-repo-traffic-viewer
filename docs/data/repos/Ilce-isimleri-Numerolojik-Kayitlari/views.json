@@ -1964,8 +1964,13 @@
       "timestamp": "2026-11-30T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-01T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
-  "count": 231,
-  "uniques": 153
+  "count": 232,
+  "uniques": 154
 }
