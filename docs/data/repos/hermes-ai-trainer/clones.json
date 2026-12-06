@@ -1944,8 +1944,13 @@
       "timestamp": "2026-12-04T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-05T00:00:00Z",
+      "count": 3,
+      "uniques": 2
     }
   ],
-  "count": 210,
-  "uniques": 197
+  "count": 213,
+  "uniques": 199
 }
