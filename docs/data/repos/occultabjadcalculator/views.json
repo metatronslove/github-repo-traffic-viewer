@@ -2169,8 +2169,13 @@
       "timestamp": "2026-12-05T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-06T00:00:00Z",
+      "count": 5,
+      "uniques": 5
     }
   ],
-  "count": 322,
-  "uniques": 191
+  "count": 327,
+  "uniques": 196
 }
