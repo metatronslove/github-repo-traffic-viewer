@@ -2254,8 +2254,18 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
-  "count": 344,
-  "uniques": 211
+  "count": 346,
+  "uniques": 213
 }
